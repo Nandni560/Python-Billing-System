@@ -15,7 +15,12 @@ for i in range(NumberofProducts):
     print(f"Total =  ₹{Total:.2f}")
     Grand_Total += Total
     print(f"Product {i+1}")
+    print(f"Grand_Total = ₹{Grand_Total: .2f} ")
+    Discount = (Grand_Total * 10)/100
+    Final_amount = Grand_Total - Discount
     
+    print(f"Discount: ₹{Discount:.2f}")
+    print("Final Amount: ₹{Final_amount:.2f}")
 
 
 
@@ -25,4 +30,3 @@ for i in range(NumberofProducts):
 
 
 
-print(f"Grand_Total = ₹{Grand_Total: .2f} ")
