@@ -21,6 +21,10 @@ for i in range(NumberofProducts):
     
     print(f"Discount: ₹{Discount:.2f}")
     print("Final Amount: ₹{Final_amount:.2f}")
+    GST = (18 * Final_amount)/100
+    print(f"GST (18%): ₹{GST:.2f}")
+    Tax_added = GST + Final_amount
+    print(f"Final Payable amount: ₹{Tax_added:.2f}")
 
 
 
