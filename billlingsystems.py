@@ -5,7 +5,12 @@ Grand_Total = 0
 for i in range(NumberofProducts):
     Product = input("Product: ")
     Price = float(input("Price: "))
+    while Price <= 0:
+         Price = float(input("Enter a POSITIVE price: "))
     Quantity = int(input("Quantity:"))
+     while Quantity <= 0:
+        Quantity = int(input("Enter a POSITIVE quantity:"))
+
 
     print("Name: ",Name)
     print("Product: ",Product)
